@@ -47,15 +47,18 @@ No programming language, framework, database, hosting provider, or deployment ap
 
 Contributions to documentation, planning, and future implementation are welcome. Start with [Getting Started](docs/GETTING_STARTED.md) and [CONTRIBUTING.md](CONTRIBUTING.md). Please use GitHub issues for actionable proposals and discussions; do not include sensitive personal information in public issues.
 
-## Repository guide
+## Project Structure
 
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — proposed functional architecture and open decisions.
-- [`docs/ROADMAP.md`](docs/ROADMAP.md) — staged, non-committal project roadmap.
-- [`docs/GETTING_STARTED.md`](docs/GETTING_STARTED.md) — contributor workflow for the current documentation-only repository.
-- [`docs/PROJECT_STRUCTURE.md`](docs/PROJECT_STRUCTURE.md) — current files and proposed future module boundaries.
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution process and review expectations.
+- [`.github/`](.github/) — issue forms and the pull request template.
+- [`application/`](application/) — requirements and scope for proposed application modules.
+- [`docs/`](docs/) — project guides, architecture, and planning documents.
+- [`404 error code template/`](404%20error%20code%20template/) — standalone HTML and CSS for a 404 page.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution workflow and review expectations.
 - [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — community participation standards.
-- [`SECURITY.md`](SECURITY.md) — responsible vulnerability reporting guidance.
+- [`SECURITY.md`](SECURITY.md) — private vulnerability reporting guidance.
+- [`LICENSE`](LICENSE) — MIT license terms.
+
+See the [Development Setup Guide](docs/DEVELOPMENT_SETUP.md) for tooling and setup steps. Some steps depend on frontend and backend initialization.
 
 ## License
 
